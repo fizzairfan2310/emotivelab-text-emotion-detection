@@ -1,8 +1,11 @@
 data/processed/
 models/
-reports/figures/
-reports/metrics/
+slides/
 .ipynb_checkpoints/
 __pycache__/
 .venv/
 .presentation-draft/
+.env
+.env.*
+*.pyc
+.DS_Store

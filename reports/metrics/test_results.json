@@ -1,0 +1,10 @@
+{
+  "TF-IDF + Logistic Regression": {
+    "accuracy": 0.8882175226586103,
+    "macro_f1": 0.8450824534284725
+  },
+  "Fine-tuned DistilBERT": {
+    "accuracy": 0.9244712990936556,
+    "macro_f1": 0.8828378763335413
+  }
+}
