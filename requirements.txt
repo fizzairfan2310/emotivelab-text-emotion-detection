@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+jupyter
+ipykernel
+streamlit>=1.66
